@@ -1,6 +1,8 @@
-# 🚀 DEPLOY YOUR WEBSITE NOW - 3 Easy Steps!
+# 🚀 DEPLOY YOUR WEBSITE NOW - NO GITHUB NEEDED!
 
-## You don't need GitHub. Just follow these 3 simple steps!
+## Your complete website is ready. Just follow these 5 simple steps to make it LIVE!
+
+**Total time: 15 minutes. No GitHub knowledge needed!**
 
 ---
 
